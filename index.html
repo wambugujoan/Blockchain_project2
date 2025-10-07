@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blockchain Student Records</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.8.1/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 Blockchain Student Records</h1>
+    <p id="status">🔴 Not connected</p>
+    <button id="connectButton" class="primary-btn">Connect MetaMask</button>
+
+    <!-- Add Student Form -->
+    <form id="addStudentForm">
+      <h2>Add Student</h2>
+      <div>
+        <label for="studentName">Student Name:</label>
+        <input type="text" id="studentName" placeholder="Enter full name" required>
+      </div>
+      <div>
+        <label for="studentAdmission">Admission Number:</label>
+        <input type="text" id="studentAdmission" placeholder="Enter admission number" required>
+      </div>
+      <div>
+        <label for="studentCourse">Course:</label>
+        <input type="text" id="studentCourse" placeholder="Enter course name" required>
+      </div>
+      <button type="submit">Add Student</button>
+    </form>
+
+    <!-- Search Student Form -->
+    <form id="searchStudentForm">
+      <h2>Search Student</h2>
+      <div>
+        <label for="searchAdmission">Admission Number:</label>
+        <input type="text" id="searchAdmission" placeholder="Enter admission number" required>
+      </div>
+      <button type="submit">Search Student</button>
+    </form>
+
+    <!-- Student List -->
+    <div class="list-section">
+      <div class="list-header">
+        <h2>Student List</h2>
+        <button id="refreshBtn" class="secondary-btn">🔄 Refresh</button>
+      </div>
+      <ul id="studentList"></ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>Built with ❤️ using Ethereum & Ethers.js</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
